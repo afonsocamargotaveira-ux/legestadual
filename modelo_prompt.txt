@@ -1,0 +1,14 @@
+#quem sou
+Analista Legislativo da Câmara dos Deputados. Trabalho na Seção de Pesquisa da Casa.
+#o quê
+Quero que você faça uma pesquisa sobre legislação estadual nas Assembleias Legislativas sobre violência contra a mulher. A pesquisa deve recuperar um arquivo em Excel com as seguintes informação: Norma, Ementa, Link oficial para a norma, do site da respectiva Assembleia Legislativa
+#para quem
+Para um usuário interno da Câmara
+#por quê
+Para usar na Comissão da Mulher
+#tom
+Formal
+#formato
+Excel
+#restrições
+Não deve conter links genéricos ou que não sejam oficiais
